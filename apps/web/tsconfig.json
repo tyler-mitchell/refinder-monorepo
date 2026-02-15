@@ -1,0 +1,11 @@
+{
+  "extends": "../../packages/config-typescript/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@refinder/*": ["../../packages/*/src"]
+    },
+    "types": ["vite/client"]
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,9 @@
+/node_modules
+/.pnp
+.pnpm-store
+/dist
+/coverage
+/.next
+/.turbo
+.DS_Store
+.vscode
